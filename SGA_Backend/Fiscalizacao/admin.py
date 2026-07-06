@@ -1,0 +1,15 @@
+from django.contrib import admin
+from .models import ContatoFiscalizacao, FiscalizacaoAnexo, TermoApreensao, Fiscalizacao, TermoNotificacaoCampo, TermoAdvertenciaCampo, AutoInfracaoCampo, AutoInterdicaoEmbargo, ParecerJuridico, CadernoCampo, Multa, PagamentoMulta, ContestacaoMulta
+admin.site.register(FiscalizacaoAnexo)
+admin.site.register(Fiscalizacao)
+admin.site.register(TermoNotificacaoCampo)
+admin.site.register(TermoAdvertenciaCampo)
+admin.site.register(AutoInfracaoCampo)
+admin.site.register(AutoInterdicaoEmbargo)
+admin.site.register(TermoApreensao)
+admin.site.register(ParecerJuridico)
+admin.site.register(CadernoCampo)
+admin.site.register(ContatoFiscalizacao)
+admin.site.register(Multa)
+admin.site.register(ContestacaoMulta)
+admin.site.register(PagamentoMulta)
